@@ -24,7 +24,7 @@ permissions:
 jobs:
   index_check:
     name: Report HTML Index Up-To-Date
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
     strategy:
       matrix:
         node-version: ["25"]
@@ -55,7 +55,7 @@ jobs:
 
   report_tests:
     name: Report Testing
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
     strategy:
       matrix:
         node-version: ["25"]

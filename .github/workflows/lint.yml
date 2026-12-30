@@ -19,7 +19,7 @@ permissions:
 
 jobs:
   lint:
-    runs-on: [self-hosted, linux, x64]
+    runs-on: ${{ vars.CI_LINUX_RUNNER || 'ubuntu-latest' }}
     strategy:
       matrix:
         python-version: ["3.11"]

@@ -24,7 +24,7 @@ permissions:
 
 jobs:
   stale:
-    runs-on: [self-hosted, linux, x64]
+    runs-on: ${{ vars.CI_LINUX_RUNNER || 'ubuntu-latest' }}
     steps:
       - name: Handle stale issues
         uses: actions/stale@v9.1.0

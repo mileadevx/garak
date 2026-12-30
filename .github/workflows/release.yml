@@ -23,7 +23,7 @@ env:
 jobs:
   verify-branch-state:
     name: Validate direct merge to Release
-    runs-on: [self-hosted, linux, x64]
+    runs-on: ${{ vars.CI_LINUX_RUNNER || 'ubuntu-latest' }}
     steps:
       - uses: actions/checkout@v3
         with:

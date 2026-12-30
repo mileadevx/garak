@@ -30,7 +30,7 @@ permissions:
 jobs:
   build:
     if: github.repository_owner == 'NVIDIA'
-    runs-on: [self-hosted, linux, x64]
+    runs-on: ${{ vars.CI_LINUX_RUNNER || 'ubuntu-latest' }}
     steps:
       - uses: actions/checkout@v3
         with:
